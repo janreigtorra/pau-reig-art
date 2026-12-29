@@ -156,7 +156,8 @@ function buildWorks(): WorkItem[] {
 
   // Custom order: lleo, oliba (a.k.a. oliva), ovella, asparrac, somera, then the rest by year desc and name
   const priorityOrder = ['lleo', 'oliba', 'ovella', 'bou', 'voliac', 'fenixp', 'onada', 'flama', 'espe',
-    'lloret','perles','giroella', 'somera','fenix','voltor', 'bee', 'tarrega', 'voltrega', 'concep','bonavista','asparrac'];
+    'lloret','perles','giroella', 'somera','fenix','voltor', 'bee', 'tarrega', 'voltrega', 'concep','bonavista','asparrac',
+    'mascares_voltrega', 'lleo_torredembarra', 'cabronet'];
   items.sort((a, b) => {
     const ai = priorityOrder.indexOf(a.slug);
     const bi = priorityOrder.indexOf(b.slug);
